@@ -1,0 +1,57 @@
+{
+    "total_logs": 100,
+    "by_level": {
+        "WARNING": 38,
+        "ERROR": 39,
+        "INFO": 23
+    },
+    "by_user": {
+        "1": {
+            "total": 10,
+            "errors": 4
+        },
+        "2": {
+            "total": 10,
+            "errors": 4
+        },
+        "3": {
+            "total": 10,
+            "errors": 4
+        },
+        "4": {
+            "total": 10,
+            "errors": 5
+        },
+        "5": {
+            "total": 10,
+            "errors": 1
+        },
+        "6": {
+            "total": 10,
+            "errors": 2
+        },
+        "7": {
+            "total": 10,
+            "errors": 6
+        },
+        "8": {
+            "total": 10,
+            "errors": 5
+        },
+        "9": {
+            "total": 10,
+            "errors": 5
+        },
+        "10": {
+            "total": 10,
+            "errors": 3
+        }
+    },
+    "top_error_messages": [
+        "repellendus qui recusandae incidunt voluptates tenetur qui omnis exercitationem",
+        "consequatur placeat omnis quisquam quia reprehenderit fugit veritatis facere",
+        "sint suscipit perspiciatis velit dolorum rerum ipsa laboriosam odio",
+        "ea molestias quasi exercitationem repellat qui ipsa sit aut",
+        "quaerat velit veniam amet cupiditate aut numquam ut sequi"
+    ]
+}
